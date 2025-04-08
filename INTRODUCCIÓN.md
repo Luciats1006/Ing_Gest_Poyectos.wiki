@@ -29,15 +29,9 @@ Se basa en 4 valores fundamentales:
 Además, se establecieron 12 principios, que incluyen:
 
 - Entrega temprana y continua de valor.
-
 * Aceptación del cambio.
-
 * Trabajo colaborativo.
-
 * Ritmo sostenible.
-
  * Excelencia técnica.
-
 * Equipos autoorganizados.
-
  * Reflexión continua.
