@@ -1,4 +1,4 @@
-# El Ciclo Scrum — Resumen Extendido
+# El Ciclo Scrum
 
 ## 1. Roles
 
