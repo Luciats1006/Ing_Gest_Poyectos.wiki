@@ -6,6 +6,16 @@ Scrum se presenta como una forma de trabajar que:
 - Promueve la adaptación constante 
 - Favorece la entrega continua de valor
 
+![image](https://github.com/user-attachments/assets/b46e0832-3532-4098-8696-34a2f1d56e34)
+
+CONCEPTOS CLAVE 
+
+- Timeboxing: trabajar con tiempos fijos (sprints).
+- Empresas del conocimiento: industrias donde el talento pesa más que los procesos.
+- Scrum ≠ procesos cerrados: es un marco flexible, no una metodología rígida.
+- No hay una única autoridad de scrum: evoluciona con la comunidad.
+- Iteración vs. cascada: trabajo evolutivo en lugar de secuencial.
+
 AGILIDAD
 - Es un enfoque de gestión pensado para entornos cambiantes, innovadores y competitivos
 - Se basa en ciclos cortos de desarrollo, adaptaciones rápidas y en poner al cliente en el centro del proceso
