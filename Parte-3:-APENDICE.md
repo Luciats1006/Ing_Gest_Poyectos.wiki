@@ -1,88 +1,56 @@
-# PARTE II: PRINCIPIOS Y VALORES EN SCRUM
+# APÉNDICE — Recursos, comunidad y mejora continua
 
-## 1. Fundamentos
+## 1. Información y recursos oficiales
 
-Scrum no puede entenderse ni aplicarse correctamente sin interiorizar los principios y valores que lo sustentan. Las prácticas del marco (roles, artefactos, eventos) son solo herramientas. Sin las raíces profundas que proporcionan los valores y principios, las prácticas aisladas pueden producir equipos desmotivados, productos mediocres y resultados pobres.
+Scrum Manager pone a disposición de los usuarios una serie de recursos digitales para profundizar en el marco ágil y acceder a material actualizado:
 
-Los principios se relacionan con la forma de trabajar (soporte de las prácticas) y los valores con la cultura organizacional.
-
----
-
-## 2. Principios
-
-### Entrega de valor
-- Scrum busca entregar valor de forma temprana y continua al cliente.
-- Implica colaboración real entre el equipo y el cliente, compartiendo una visión común.
-
-### Mejora continua
-- Se reflexiona frecuentemente sobre el trabajo realizado para adaptarlo y mejorarlo.
-- La mejora se aplica tanto a los procesos como a los productos.
-
-### Desarrollo iterativo e incremental
-- El producto se construye por incrementos sobre un mínimo viable inicial.
-- Permite ir validando funcionalidades y ajustando requisitos a lo largo del tiempo.
-
-### Ritmo de trabajo sostenible
-- Se evita el sobreesfuerzo y la acumulación de tareas.
-- El objetivo es mantener un ritmo constante y saludable para el equipo.
-
-### Atención continua a la excelencia
-- Se aplican técnicas que aseguren calidad desde el inicio.
-- La detección temprana de errores es clave para evitar acumulación de deuda técnica.
-
-### Operativa visible
-- Todo el equipo debe poder visualizar en qué punto se encuentra el proyecto.
-- La transparencia favorece la colaboración y la toma de decisiones.
-
-### Cadencia y sincronización global
-- Importante en proyectos con múltiples equipos.
-- Se busca sincronizar sprints y entregas para mantener coherencia global.
-
-### Personas sobre procesos
-- La calidad no depende solo de los métodos, sino del conocimiento tácito y la inteligencia colectiva del equipo.
+- **Última versión del temario**: [scrummanager.com/info/docs-media](https://scrummanager.com/website/c/info/docs-media.php)
+- **Plataforma Open Knowledge**: biblioteca de acceso libre sobre gestión ágil y Scrum. [scrummanager.com/open-knowledge](https://scrummanager.com/open-knowledge/)
+- **Blog oficial**: artículos y publicaciones periódicas. [scrummanager.com/blog](https://www.scrummanager.com/blog/)
+- **Información sobre certificaciones**: [scrummanager.com/academic-framework](https://scrummanager.com/website/c/info/academic-framework.php)
+- **Preguntas frecuentes sobre formación y exámenes**: [scrummanager.com/faqs](https://scrummanager.com/website/c/info/faqs.php)
 
 ---
 
-## 3. Valores
+## 2. Redes sociales y plataformas de divulgación
 
-Una cultura organizacional alineada con Scrum debe fomentar los siguientes valores:
+Scrum Manager mantiene presencia activa en medios para fomentar la formación continua y la conexión profesional:
 
-- **Asertividad**: comunicación directa, respetuosa y clara.
-- **Valoración del talento**: el conocimiento y la iniciativa personal son fundamentales.
-- **Claridad**: tanto en las metas como en las expectativas y responsabilidades.
-- **Confianza**: esencial para la colaboración efectiva.
-- **Estructura desjerarquizada**: se eliminan barreras entre roles para favorecer la colaboración.
-- **Propósito común**: todo el equipo debe compartir la visión del producto.
-
-Además, el apoyo desde la dirección es imprescindible para que estos valores se consoliden: una gerencia comprometida, implicada y que proporcione recursos.
+- [Twitter](https://twitter.com/scrummanager)
+- [LinkedIn](https://www.linkedin.com/company/scrum-manager)
+- [YouTube](https://www.youtube.com/@scrummanager/featured)
+- [Spotify](https://acortar.link/c8jESa)
+- [iVoox](https://acortar.link/qRRe4L)
+- Podcast y recursos móviles: [Agilidad On The Go](https://scrummanager.com/open-knowledge/)
 
 ---
 
-## 4. Las personas y sus roles
+## 3. Mejora continua y control de calidad
 
-### Importancia de las personas
-- Las prácticas ágiles solo son efectivas si son asumidas por personas con talento y compromiso.
-- El desarrollo del equipo requiere una cultura organizativa que potencie estos valores.
+Scrum Manager establece un modelo de mejora continua basado en:
 
-### Propietario del producto (Product Owner)
-- Gestiona la pila del producto y es responsable de la entrega continua de valor.
-- Representa al cliente y comunica su visión al equipo.
-- Toma decisiones estratégicas sobre las prioridades.
+- **Valoraciones de estudiantes** tras actividades formativas.
+- Evaluaciones anónimas sobre materiales, tutores y centros.
+- Recogida de sugerencias en el área de miembros: [scrummanager.com](https://scrummanager.com)
 
-### Desarrolladores
-- Construyen el incremento y mantienen un ritmo sostenible.
-- Son críticos con su propio trabajo para mejorarlo continuamente.
-- Trabajan de forma colectiva, valorando el talento individual y el aprendizaje grupal.
-
-### Scrum Master
-- Garantiza que el marco Scrum funcione correctamente.
-- Modera las reuniones, elimina impedimentos y facilita la autogestión.
-- Especialmente necesario en equipos nuevos o con alta rotación de personal.
-- En equipos maduros, algunas funciones del Scrum Master pueden ser asumidas colectivamente.
+Este sistema permite mantener estándares de calidad en la enseñanza y adaptar los contenidos a las necesidades reales de los usuarios.
 
 ---
 
-## 5. Conclusión
+## 4. Referencias bibliográficas destacadas
 
-Scrum no se limita a una metodología técnica. Es un marco que requiere comprensión profunda de sus **valores culturales** y sus **principios de trabajo**, que deben ser asumidos por cada miembro del equipo y respaldados por la organización. Solo así se logrará una verdadera transformación ágil que genere productos valiosos, equipos motivados y empresas adaptables.
+El temario se apoya en publicaciones clave sobre desarrollo ágil, gestión del conocimiento y calidad del software. Algunas referencias incluyen:
 
+- Beck, K. (1999). *Extreme Programming Explained*.
+- Nonaka, I., & Takeuchi, H. (1986–2004). *The New New Product Development Game*, *The Knowledge-Creating Company*, *Hitotsubashi on Knowledge Management*.
+- Schwaber, K. (1995, 2006). *SCRUM Development Process*.
+- Bhatti, K. (2019). *The Tree Retrospective Model*.
+- Scrum Manager Podcast (varios episodios sobre backlog, estimaciones, eventos, etc.).
+
+Una recopilación completa está disponible en el propio sitio de Scrum Manager.
+
+---
+
+## Conclusión
+
+Este apéndice es especialmente útil para profesionales y estudiantes que desean ampliar sus conocimientos, contrastar fuentes y mantenerse actualizados. Aporta valor añadido al contenido teórico, ofreciendo canales de comunicación directa, aprendizaje autónomo y reflexión continua sobre la práctica ágil.
