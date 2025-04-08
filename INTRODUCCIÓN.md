@@ -5,3 +5,17 @@ Scrum se presenta como una forma de trabajar que:
 - Prioriza a las personas
 - Promueve la adaptación constante 
 - Favorece la entrega continua de valor
+
+AGILIDAD
+- Es un enfoque de gestión pensado para entornos cambiantes, innovadores y competitivos
+- Se basa en ciclos cortos de desarrollo, adaptaciones rápidas y en poner al cliente en el centro del proceso
+- Se opone a la planificación cerrada y rígida -> gestión predictiva
+
+GESTIÓN PREDICTIVA (ingeniería tradicional)
+Se basa en:
+
+- Ingeniería de procesos: la **calidad** depende del **proceso**, no de las personas
+- Gestión basada en **planificación**: todo se define y se controla desde el **principio**
+
+No se adapta a productos como apps, software o servicios digitales, que requieren flexibilidad y aprendizaje continuo.
+
