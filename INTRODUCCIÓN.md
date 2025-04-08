@@ -45,3 +45,20 @@ Además, se establecieron 12 principios, que incluyen:
  * Excelencia técnica.
 * Equipos autoorganizados.
  * Reflexión continua.
+
+TIPOS DE CONOCIMIENTO
+- Conocimiento explícito: se transmite con documentos, procesos, reglas. Es típico de modelos tradicionales.
+- Conocimiento tácito: reside en la experiencia y habilidades de las personas. Es la base de la agilidad.
+
+DIFERENCIAS EN GESTIÓN
+<html>
+<body>
+<!--StartFragment-->
+Enfoque | Desarrollo | Trabajo | Conocimiento
+-- | -- | -- | --
+Predictivo | Completo, plan cerrado | Secuencial (por fases) | Basado en procesos
+Evolutivo (Scrum) | Incremental | Concurrente (fases solapadas) | Basado en personas
+
+<!--EndFragment-->
+</body>
+</html>
