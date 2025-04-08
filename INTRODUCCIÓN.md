@@ -1,1 +1,2 @@
-Hay que rellenar esto
+RESUMEN
+La gestión ágil, **SCRUM**, nace como respuesta a las limitaciones de los modelos tradicionales de gestión de proyectos, también conocidos como predictivos. En estos modelos, el éxito se mide por el cumplimiento de plazos, costes y funcionalidades predefinidas. Sin embargo, en entornos de cambio rápido e innovación constante, esta rigidez resulta ineficaz.
