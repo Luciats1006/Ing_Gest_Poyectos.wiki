@@ -19,3 +19,25 @@ Se basa en:
 
 No se adapta a productos como apps, software o servicios digitales, que requieren flexibilidad y aprendizaje continuo.
 
+MANIFIESTO ÁGIL (2001)
+Se basa en 4 valores fundamentales:
+- Individuos e interacciones sobre procesos y herramientas.
+- Software funcionando sobre documentación exhaustiva.
+- Colaboración con el cliente sobre negociación de contratos.
+- Respuesta al cambio sobre seguir un plan.
+
+Además, se establecieron 12 principios, que incluyen:
+
+- Entrega temprana y continua de valor.
+
+* Aceptación del cambio.
+
+* Trabajo colaborativo.
+
+* Ritmo sostenible.
+
+ * Excelencia técnica.
+
+* Equipos autoorganizados.
+
+ * Reflexión continua.
