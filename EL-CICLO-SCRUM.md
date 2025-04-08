@@ -1,125 +1,115 @@
-# 📘 EL CICLO SCRUM
+# El Ciclo Scrum — Resumen Extendido
 
-## ✅ 1. ROLES
+## 1. Roles
 
-### 🧭 Scrum Master
-- Facilita que el equipo entienda y use Scrum correctamente.
-- Elimina impedimentos que dificulten el progreso.
-- Forma y asesora al equipo y al Product Owner.
-- Modera reuniones y vela por el respeto al marco Scrum.
-- Fomenta la mejora continua, sin imponer jerarquías.
+### Scrum Master
+- Responsable de facilitar que el equipo comprenda y utilice correctamente el marco Scrum.
+- Se asegura del cumplimiento de las reglas y principios ágiles.
+- Elimina impedimentos y obstáculos que puedan ralentizar el trabajo.
+- Promueve la mejora continua y una cultura de colaboración.
+- No ejerce autoridad sobre el equipo, sino que actúa como guía y facilitador.
 
-### 👤 Product Owner (Propietario del Producto)
-- Representa al cliente y maximiza el valor del producto.
-- Define, gestiona y prioriza la **pila del producto**.
-- Conoce las necesidades del negocio y los objetivos.
-- Participa activamente en la planificación de sprints.
-- Decide qué se construye y en qué orden.
-- Se espera que sea una única persona, con autoridad de decisión.
+### Product Owner (Propietario del Producto)
+- Representa al cliente y es responsable de maximizar el valor del producto.
+- Gestiona y prioriza la pila del producto.
+- Define la visión del producto y sus funcionalidades clave.
+- Participa activamente en la planificación de cada sprint.
+- Tiene autoridad para tomar decisiones y modificar el backlog según el contexto del negocio.
 
-### 👨‍💻 Desarrolladores
-- Son quienes construyen los incrementos del producto.
-- Equipos multifuncionales, entre 3 y 9 miembros.
-- Se autogestionan y comparten responsabilidad.
-- No siguen órdenes individuales: colaboran como un equipo.
-- Pueden tener especialidades, pero comparten objetivo común.
-
----
-
-## 📦 2. ARTEFACTOS
-
-### 📋 Pila del Producto (Product Backlog)
-- Lista priorizada de funcionalidades y requisitos.
-- Evoluciona constantemente (es un artefacto "vivo").
-- Contiene **historias de usuario**, tareas técnicas, mejoras o bugs.
-- Sólo el Product Owner puede modificar su contenido.
-- Las historias más prioritarias deben estar bien definidas y "ready".
-
-### 📋 Pila del Sprint (Sprint Backlog)
-- Subconjunto de la pila del producto seleccionado para un sprint.
-- Elaborada y gestionada por los desarrolladores.
-- Incluye unidades de trabajo divididas por tareas.
-- Se actualiza a diario durante el sprint.
-- Permite monitorizar avance y detectar cuellos de botella.
-
-### ⚙️ Incremento
-- Resultado funcional y entregable al final del sprint.
-- Debe estar **terminado**, probado y validado.
-- Cada incremento se suma al anterior: el producto crece.
-- Tiene que cumplir con la **Definition of Done (DoD)** acordada.
+### Desarrolladores
+- Personas que construyen el incremento del producto.
+- Son responsables del trabajo técnico durante el sprint.
+- Se espera que trabajen de manera multifuncional y autogestionada.
+- Colaboran directamente con el Product Owner.
+- Comparten responsabilidades y objetivos comunes como equipo.
 
 ---
 
-## 🔁 3. EVENTOS
+## 2. Artefactos
 
-### ⏱ Sprint
-- Iteración de duración fija (1 a 4 semanas).
-- Estructura básica de Scrum que da ritmo al desarrollo.
-- Durante el sprint no se hacen cambios al objetivo.
-- El trabajo no terminado no se entrega como parte del incremento.
+### Pila del Producto (Product Backlog)
+- Lista dinámica de requisitos del producto expresados habitualmente en forma de historias de usuario.
+- Evoluciona constantemente según el feedback y la evolución del producto.
+- Se prioriza por valor de negocio.
+- Es gestionada exclusivamente por el Product Owner.
 
-### 📅 Planificación del Sprint
-- Marca el inicio del sprint.
-- Se define **qué se va a hacer** (historias a trabajar).
-- Se acuerda **cómo se hará** (división en tareas).
-- El equipo formula el **objetivo del sprint**.
+### Pila del Sprint (Sprint Backlog)
+- Subconjunto de la pila del producto seleccionado para trabajar durante el sprint.
+- Contiene tareas concretas a ejecutar por los desarrolladores.
+- Es propiedad exclusiva del equipo de desarrollo, que puede reorganizarla durante el sprint.
 
-### ☕ Scrum Diario
-- Reunión breve diaria (máx. 15 min).
-- Se hace de pie y al lado del tablero del sprint.
-- Formato clásico: qué hice ayer, qué haré hoy, qué problemas tengo.
-- Formato moderno: centrado en las tareas, no en personas.
-- El Scrum Master toma nota de bloqueos para resolverlos luego.
-
-### 👀 Revisión del Sprint
-- Muestra del incremento a todas las partes interesadas.
-- Feedback directo para el Product Owner.
-- Se evalúan logros y se ajusta la pila del producto.
-- Duración estimada: 1 a 4 horas, según la complejidad.
-
-### 🔍 Retrospectiva del Sprint
-- Reunión introspectiva del equipo Scrum.
-- Se analiza el proceso de trabajo (no el producto).
-- Se identifican mejoras y problemas.
-- Se acuerdan acciones para el siguiente sprint.
+### Incremento
+- Resultado funcional del trabajo del sprint.
+- Debe cumplir con la definición de "terminado" (Definition of Done).
+- Es potencialmente entregable al cliente.
+- Refleja avance tangible del producto en cada iteración.
 
 ---
 
-## 💡 4. PRINCIPIOS CLAVE DEL CICLO
+## 3. Eventos
 
-### 🔄 Desarrollo incremental
-- Se entrega valor poco a poco.
-- Permite detectar errores y adaptar el producto en fases tempranas.
+### Sprint
+- Iteración de trabajo con duración fija (entre 1 y 4 semanas).
+- Tiene un objetivo definido y debe finalizar con un incremento del producto.
+- Proporciona cadencia y regularidad al desarrollo.
 
-### 🧩 Solapamiento de fases
-- No hay etapas cerradas como en cascada.
-- Diseño, desarrollo y pruebas suceden en paralelo.
+### Planificación del Sprint
+- Reunión al inicio del sprint donde se define el trabajo a realizar y se establece el objetivo del sprint.
+- Participan el Product Owner y los desarrolladores, y es facilitada por el Scrum Master.
+- Se concreta qué elementos del backlog se van a trabajar y cómo se abordarán.
 
-### 🧠 Autogestión
-- Los equipos se organizan y toman decisiones por sí mismos.
-- Se elimina la figura del gestor tradicional.
+### Scrum Diario
+- Reunión breve (máximo 15 minutos) realizada cada día de trabajo.
+- Permite sincronizar esfuerzos, identificar impedimentos y ajustar la planificación diaria.
+- Favorece la transparencia y la coordinación del equipo.
+- Puede seguir un enfoque centrado en el trabajo pendiente más que en el desempeño individual.
 
-### 🐷 Comprometidos vs. 🐔 Implicados
-- **Comprometidos**: trabajan directamente en el producto (roles Scrum).
-- **Implicados**: observan o apoyan desde fuera (clientes, managers, etc).
-- Metáfora del cerdo y la gallina: el cerdo pone todo (jamón), la gallina no (huevos).
+### Revisión del Sprint
+- Reunión para presentar el incremento desarrollado a los interesados.
+- Se recogen observaciones, se evalúa el resultado y se proponen posibles mejoras o ajustes.
+- Genera información valiosa para adaptar el backlog del producto.
 
-### 🤝 Colaboración
-- El trabajo se distribuye por capacidades, no jerarquía.
-- El equipo comparte visión y responsabilidad colectiva.
-
----
-
-## 📏 5. TÉCNICAS COMPLEMENTARIAS
-
-- **Definition of Done (DoD)**: define cuándo algo está realmente terminado.
-- **Definition of Ready (DoR)**: establece cuándo una historia está lista para incluir en un sprint.
-- **Burn Down Chart**: gráfico que muestra el trabajo pendiente durante el sprint.
-- **Estimaciones**: uso de puntos de historia o tiempo ideal para prever esfuerzo.
+### Retrospectiva del Sprint
+- Encuentro posterior a la revisión del sprint, centrado en mejorar la dinámica del equipo y su forma de trabajo.
+- Se identifican prácticas eficaces y áreas de mejora.
+- Se definen acciones para implementar en el próximo sprint.
+- Implica a todo el equipo Scrum.
 
 ---
 
-## 🧠 CONCLUSIÓN
+## 4. Principios clave del marco Scrum
 
-Scrum no es una metodología rígida, sino un **marco adaptable**. Sus eventos, roles y artefactos se usan como apoyo para equipos que entregan valor **de forma continua y con autogestión**, especialmente en **entornos cambiantes, creativos y rápidos**.
+### Desarrollo incremental
+- Permite entregar funcionalidades de forma progresiva y ajustable.
+- Facilita detectar errores y adaptar soluciones en fases tempranas del desarrollo.
 
+### Solapamiento de fases
+- Sustituye el enfoque secuencial por un enfoque concurrente.
+- Diseño, codificación, pruebas y mejora continua se realizan en paralelo.
+
+### Autogestión
+- El equipo organiza y ejecuta su propio trabajo sin necesidad de una figura de control externo.
+- Se fomenta la toma de decisiones compartida y la corresponsabilidad.
+
+### Compromiso e implicación
+- Se distingue entre miembros comprometidos (roles Scrum) e implicados (stakeholders o partes interesadas).
+- La diferencia radica en el grado de responsabilidad directa en el producto.
+
+### Colaboración
+- Se prioriza el trabajo conjunto sobre la división rígida de roles.
+- La responsabilidad sobre el resultado final es compartida.
+
+---
+
+## 5. Herramientas y prácticas adicionales
+
+- **Definition of Done (DoD)**: criterios que definen cuándo una unidad de trabajo se considera completamente terminada.
+- **Definition of Ready (DoR)**: establece los requisitos mínimos para que una historia pueda incluirse en un sprint.
+- **Burn Down Chart**: gráfico de trabajo restante a lo largo del sprint.
+- **Estimaciones ágiles**: uso de puntos de historia o tiempo ideal para planificar y medir el esfuerzo.
+
+---
+
+## Conclusión
+
+Scrum es un marco de trabajo ágil orientado a entornos complejos y cambiantes. Se basa en la entrega incremental, la autogestión y la mejora continua. Sus roles, artefactos y eventos estructuran el trabajo de forma que se maximice el valor entregado al cliente, minimizando riesgos y mejorando la adaptabilidad del equipo.
