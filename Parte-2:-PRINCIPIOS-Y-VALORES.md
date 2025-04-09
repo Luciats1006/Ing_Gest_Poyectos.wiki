@@ -1,4 +1,27 @@
-# 1. Fundamentos
+# RESUMEN
+
+Scrum no es solo una colección de prácticas o herramientas; es un **marco de trabajo** que se fundamenta en **principios de actuación** y **valores culturales**. Aplicar Scrum de forma mecánica, sin comprender estos fundamentos, puede llevar a equipos desmotivados, baja calidad del producto y fracasos organizativos.
+
+![image](https://github.com/user-attachments/assets/5853887f-292b-4d32-9104-1a93db43820f)
+
+# CONCEPTOS CLAVE
+
+- **Scrum no son solo herramientas**: roles, eventos y artefactos deben ir acompañados de principios y valores.
+- **Entrega de valor**: el objetivo central es generar valor continuo para el cliente.
+- **Mejora continua**: se adapta y refina tanto el producto como la forma de trabajar.
+- **Iteración + Incremento**: el desarrollo se basa en pequeños pasos validados.
+- **Ritmo sostenible**: evitar el sobreesfuerzo y mantener equilibrio.
+- **Excelencia técnica**: calidad desde el inicio, evitando deuda técnica.
+- **Transparencia**: visibilidad del progreso para todos los miembros.
+- **Personas > Procesos**: el talento humano es el factor más determinante.
+- **Valores culturales**: confianza, asertividad, propósito común...
+- **Roles claros**:
+  - **Product Owner**: visión y prioridades del producto.
+  - **Desarrolladores**: construcción colectiva con mejora constante.
+  - **Scrum Master**: facilitador del marco, especialmente útil en equipos nuevos.
+- **Dirección implicada**: el respaldo organizacional es clave para consolidar scrum.
+
+# 1. FUNDAMENTOS
 
 Scrum no puede entenderse ni aplicarse correctamente sin interiorizar los principios y valores que lo sustentan. Las prácticas del marco (roles, artefactos, eventos) son solo herramientas. Sin las raíces profundas que proporcionan los valores y principios, las prácticas aisladas pueden producir equipos desmotivados, productos mediocres y resultados pobres.
 
@@ -6,7 +29,7 @@ Los principios se relacionan con la forma de trabajar (soporte de las prácticas
 
 ---
 
-# 2. Principios
+# 2. PRINCIPIOS
 
 ## Entrega de valor
 - Scrum busca entregar valor de forma temprana y continua al cliente.
@@ -41,7 +64,7 @@ Los principios se relacionan con la forma de trabajar (soporte de las prácticas
 
 ---
 
-# 3. Valores
+# 3. VALORES
 
 Una cultura organizacional alineada con Scrum debe fomentar los siguientes valores:
 
@@ -56,7 +79,7 @@ Además, el apoyo desde la dirección es imprescindible para que estos valores s
 
 ---
 
-# 4. Las personas y sus roles
+# 4. LAS PERSONAS Y SUS ROLES
 
 ## Importancia de las personas
 - Las prácticas ágiles solo son efectivas si son asumidas por personas con talento y compromiso.
@@ -80,7 +103,7 @@ Además, el apoyo desde la dirección es imprescindible para que estos valores s
 
 ---
 
-# 5. Conclusión
+# CONCLUSION
 
 Scrum no se limita a una metodología técnica. Es un marco que requiere comprensión profunda de sus **valores culturales** y sus **principios de trabajo**, que deben ser asumidos por cada miembro del equipo y respaldados por la organización. Solo así se logrará una verdadera transformación ágil que genere productos valiosos, equipos motivados y empresas adaptables.
 
