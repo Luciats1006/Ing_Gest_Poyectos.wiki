@@ -1,3 +1,21 @@
+# RESUMEN
+
+La Parte I del libro describe el marco Scrum compuesto por roles (Scrum Master, Product Owner, Desarrolladores), artefactos (Pila del Producto, Pila del Sprint, Incremento) y eventos (Sprint, Planificación, Scrum Diario, Revisión, Retrospectiva). Scrum se basa en la autogestión, el desarrollo incremental y la entrega continua de valor al cliente.
+
+Se promueven la colaboración, la inspección, la adaptación y el aprovechamiento del conocimiento tácito del equipo, priorizando la flexibilidad y la mejora continua frente al seguimiento rígido de procesos.
+
+![image](https://github.com/user-attachments/assets/c2181842-b7b7-40a5-9b7d-ed343adbe5b4)
+
+# CONCEPTOS CLAVE
+
+* Desarrollo incremental: Se entrega funcionalidad progresivamente.
+* Timeboxing: Limita el tiempo del Sprint para mantener el ritmo.
+* Autogestión: Equipos que deciden cómo organizar su trabajo.
+* Meta del Sprint: Cada Sprint tiene un objetivo claro y compartido.
+* Comprometidos vs. Implicados: “Cerdo” = compromiso total. “Gallina” = solo implicación.
+* Historias de Usuario: Unidad principal de trabajo basada en valor para el usuario.
+* Estimación Ágil: Se estima en puntos o tiempo ideal, centrado en lo que queda por hacer.
+
 # 1. ROLES
 
 ## Scrum Master
