@@ -1,6 +1,9 @@
-# APÉNDICE — Recursos, comunidad y mejora continua
+# RESUMEN
 
-## 1. Información y recursos oficiales
+**Scrum Manager** ofrece recursos para profundizar en **Scrum**, como acceso al **temario actualizado**, una **plataforma de conocimiento** y presencia en **redes sociales**. Su enfoque de **mejora continua** se basa en **valoraciones** y **sugerencias** de usuarios. El **temario** está respaldado por expertos en **agilidad** y **calidad del software**, siendo útil tanto para **profesionales** como **estudiantes**.
+
+
+# 1. INFORMACIÓN Y RECURSOS OFICIALES
 
 Scrum Manager pone a disposición de los usuarios una serie de recursos digitales para profundizar en el marco ágil y acceder a material actualizado:
 
@@ -12,7 +15,7 @@ Scrum Manager pone a disposición de los usuarios una serie de recursos digitale
 
 ---
 
-## 2. Redes sociales y plataformas de divulgación
+# 2. REDES SOCIALES Y PLATAFORMAS DE DIVULGACIÓN
 
 Scrum Manager mantiene presencia activa en medios para fomentar la formación continua y la conexión profesional:
 
@@ -25,7 +28,7 @@ Scrum Manager mantiene presencia activa en medios para fomentar la formación co
 
 ---
 
-## 3. Mejora continua y control de calidad
+# 3. MEJORA CONTINUA Y CONTROL DE CALIDAD
 
 Scrum Manager establece un modelo de mejora continua basado en:
 
@@ -37,7 +40,7 @@ Este sistema permite mantener estándares de calidad en la enseñanza y adaptar 
 
 ---
 
-## 4. Referencias bibliográficas destacadas
+# 4. REFERENCIAS BIBLIOGRÁFICAS
 
 El temario se apoya en publicaciones clave sobre desarrollo ágil, gestión del conocimiento y calidad del software. Algunas referencias incluyen:
 
@@ -51,6 +54,6 @@ Una recopilación completa está disponible en el propio sitio de Scrum Manager.
 
 ---
 
-## Conclusión
+# CONCLUSIÓN
 
 Este apéndice es especialmente útil para profesionales y estudiantes que desean ampliar sus conocimientos, contrastar fuentes y mantenerse actualizados. Aporta valor añadido al contenido teórico, ofreciendo canales de comunicación directa, aprendizaje autónomo y reflexión continua sobre la práctica ágil.
