@@ -63,3 +63,18 @@ Además, se establecieron **12 principios**, que incluyen:
 |--------------------|----------------------------|----------------------------------|---------------------------|
 | **Predictivo**     | Completo, plan cerrado     | Secuencial (*por fases*)         | Basado en **procesos**    |
 | **Evolutivo (Scrum)** | **Incremental**             | **Concurrente** (*fases solapadas*) | Basado en **personas**     |
+
+# CONCLUSIÓN
+
+La **introducción** del libro deja claro que **scrum** y la **gestión ágil** no son solo un conjunto de técnicas o herramientas, sino una **forma de pensar y trabajar** adaptada a los desafíos actuales de las organizaciones. 
+
+En un entorno donde el **cambio es constante** y el valor se genera desde la **colaboración y el talento**, la **planificación rígida** de los modelos predictivos resulta insuficiente. 
+
+La agilidad apuesta por:
+
+- Equipos **autogestionados**.
+- **Iteraciones cortas** y entrega continua.
+- **Adaptación rápida** ante nuevos escenarios.
+- Enfoque centrado en las **personas** y la **comunicación directa**.
+
+Adoptar scrum implica un cambio cultural: dejar de confiar exclusivamente en los procesos y empezar a **confiar en los equipos**, en su capacidad para tomar decisiones, aprender y evolucionar. Solo así se puede construir valor de forma sostenible en el tiempo.
