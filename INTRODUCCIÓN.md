@@ -18,13 +18,13 @@ La **gestión ágil**, **SCRUM**, nace como respuesta a las limitaciones de los 
 - **No hay una única autoridad de scrum**: evoluciona con la **comunidad**.
 - **Iteración vs. cascada**: trabajo **evolutivo** en lugar de secuencial.
 
-# AGILIDAD
+# 1. AGILIDAD
 
 - Es un enfoque de gestión pensado para **entornos cambiantes, innovadores y competitivos**.
 - Se basa en **ciclos cortos de desarrollo**, **adaptaciones rápidas** y en poner al **cliente** en el centro del proceso.
 - Se opone a la **planificación cerrada y rígida** → gestión **predictiva**.
 
-# GESTIÓN PREDICTIVA (Ingeniería Tradicional)
+# 2. GESTIÓN PREDICTIVA (Ingeniería Tradicional)
 
 Se basa en:
 
@@ -33,7 +33,7 @@ Se basa en:
 
 No se adapta a productos como **apps, software o servicios digitales**, que requieren **flexibilidad y aprendizaje continuo**.
 
-# MANIFIESTO ÁGIL (2001)
+# 3. MANIFIESTO ÁGIL (2001)
 
 Se basa en **4 valores fundamentales**:
 
@@ -52,12 +52,12 @@ Además, se establecieron **12 principios**, que incluyen:
 - **Equipos autoorganizados**.
 - **Reflexión continua**.
 
-# TIPOS DE CONOCIMIENTO
+# 4. TIPOS DE CONOCIMIENTO
 
 - **Conocimiento explícito**: se transmite con **documentos, procesos, reglas**. Es típico de modelos tradicionales.
 - **Conocimiento tácito**: reside en la **experiencia y habilidades** de las personas. Es la base de la **agilidad**.
 
-# DIFERENCIAS EN GESTIÓN
+# 5. DIFERENCIAS EN GESTIÓN
 
 | **Enfoque**        | **Desarrollo**             | **Trabajo**                     | **Conocimiento**         |
 |--------------------|----------------------------|----------------------------------|---------------------------|
