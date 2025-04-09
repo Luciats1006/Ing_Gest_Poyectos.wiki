@@ -1,4 +1,4 @@
-# 1. Roles
+# 1. ROLES
 
 ## Scrum Master
 - Responsable de facilitar que el equipo comprenda y utilice correctamente el marco Scrum.
@@ -23,7 +23,7 @@
 
 ---
 
-# 2. Artefactos
+# 2. ARTEFACTOS
 
 ## Pila del Producto (Product Backlog)
 - Lista dinámica de requisitos del producto expresados habitualmente en forma de historias de usuario.
@@ -44,7 +44,7 @@
 
 ---
 
-# 3. Eventos
+# 3. EVENTOS
 
 ## Sprint
 - Iteración de trabajo con duración fija (entre 1 y 4 semanas).
@@ -75,7 +75,7 @@
 
 ---
 
-# 4. Principios clave del marco Scrum
+# 4. PRINCIPIOS CLAVE DEL SCRUM
 
 ## Desarrollo incremental
 - Permite entregar funcionalidades de forma progresiva y ajustable.
@@ -99,7 +99,7 @@
 
 ---
 
-# 5. Herramientas y prácticas adicionales
+# 5. HERRAMIENTAS Y PRÁCTICAS ADICIONALES
 
 - **Definition of Done (DoD)**: criterios que definen cuándo una unidad de trabajo se considera completamente terminada.
 - **Definition of Ready (DoR)**: establece los requisitos mínimos para que una historia pueda incluirse en un sprint.
@@ -108,6 +108,6 @@
 
 ---
 
-# Conclusión
+# CONCLUSION
 
 Scrum es un marco de trabajo ágil orientado a entornos complejos y cambiantes. Se basa en la entrega incremental, la autogestión y la mejora continua. Sus roles, artefactos y eventos estructuran el trabajo de forma que se maximice el valor entregado al cliente, minimizando riesgos y mejorando la adaptabilidad del equipo.
